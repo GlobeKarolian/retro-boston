@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-29T17:43:36.466019+00:00",
-  "temperature": 55,
+  "lastUpdated": "2026-11-30T00:01:37.223903+00:00",
+  "temperature": 42,
   "temperatureUnit": "F",
-  "shortForecast": "Mostly Sunny",
-  "name": "This Afternoon",
-  "detailedForecast": "Mostly sunny, with a high near 55. Southwest wind around 6 mph."
+  "shortForecast": "Mostly Cloudy then Chance Light Rain",
+  "name": "Tonight",
+  "detailedForecast": "A chance of rain between 3am and 5am, then rain and patchy fog. Mostly cloudy. Low around 42, with temperatures rising to around 51 overnight. South wind 1 to 8 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
 }
