@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-30T21:18:35.783938+00:00",
-  "temperature": 60,
+  "lastUpdated": "2026-12-01T10:46:40.563398+00:00",
+  "temperature": 32,
   "temperatureUnit": "F",
-  "shortForecast": "Mostly Sunny",
-  "name": "This Afternoon",
-  "detailedForecast": "Mostly sunny. High near 60, with temperatures falling to around 53 in the afternoon. North wind around 16 mph, with gusts as high as 39 mph."
+  "shortForecast": "Clear",
+  "name": "Overnight",
+  "detailedForecast": "Clear, with a low around 32. Northwest wind around 7 mph."
 }
