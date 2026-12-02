@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-01T10:46:40.563398+00:00",
-  "temperature": 32,
+  "lastUpdated": "2026-12-02T08:53:20.523492+00:00",
+  "temperature": 30,
   "temperatureUnit": "F",
-  "shortForecast": "Clear",
+  "shortForecast": "Cloudy",
   "name": "Overnight",
-  "detailedForecast": "Clear, with a low around 32. Northwest wind around 7 mph."
+  "detailedForecast": "Cloudy, with a low around 30. Northwest wind around 1 mph."
 }
