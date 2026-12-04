@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-04T16:55:24.874401+00:00",
-  "temperature": 56,
+  "lastUpdated": "2026-12-04T23:51:31.663223+00:00",
+  "temperature": 44,
   "temperatureUnit": "F",
-  "shortForecast": "Partly Sunny",
-  "name": "Today",
-  "detailedForecast": "Partly sunny. High near 56, with temperatures falling to around 49 in the afternoon. East wind around 9 mph."
+  "shortForecast": "Rain Showers",
+  "name": "Tonight",
+  "detailedForecast": "Rain showers between 11pm and 4am, then rain showers and areas of fog. Cloudy. Low around 44, with temperatures rising to around 51 overnight. South wind around 8 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
 }
