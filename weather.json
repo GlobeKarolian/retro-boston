@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T11:24:50.026897+00:00",
-  "temperature": 56,
+  "lastUpdated": "2026-12-04T07:49:58.260120+00:00",
+  "temperature": 41,
   "temperatureUnit": "F",
-  "shortForecast": "Mostly Sunny",
-  "name": "Today",
-  "detailedForecast": "Mostly sunny, with a high near 56. Southwest wind 2 to 9 mph, with gusts as high as 21 mph."
+  "shortForecast": "Mostly Cloudy",
+  "name": "Overnight",
+  "detailedForecast": "Mostly cloudy, with a low around 41. West wind around 3 mph."
 }
