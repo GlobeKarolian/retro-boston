@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-05T17:06:31.449015+00:00",
-  "temperature": 65,
+  "lastUpdated": "2026-12-05T23:11:45.031083+00:00",
+  "temperature": 35,
   "temperatureUnit": "F",
-  "shortForecast": "Sunny",
-  "name": "This Afternoon",
-  "detailedForecast": "Sunny. High near 65, with temperatures falling to around 59 in the afternoon. Northwest wind 6 to 9 mph, with gusts as high as 21 mph."
+  "shortForecast": "Partly Cloudy",
+  "name": "Tonight",
+  "detailedForecast": "Partly cloudy, with a low around 35. North wind 5 to 8 mph, with gusts as high as 23 mph."
 }
