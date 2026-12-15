@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T07:44:20.986096+00:00",
-  "temperature": 40,
+  "lastUpdated": "2026-12-15T04:58:26.729790+00:00",
+  "temperature": 55,
   "temperatureUnit": "F",
-  "shortForecast": "Mostly Cloudy",
-  "name": "Overnight",
-  "detailedForecast": "Mostly cloudy, with a low around 40. South wind around 5 mph."
+  "shortForecast": "Rain",
+  "name": "Tonight",
+  "detailedForecast": "Rain and patchy fog. Cloudy, with a low around 55. South wind 24 to 30 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
 }
