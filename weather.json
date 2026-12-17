@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T21:40:34.580687+00:00",
-  "temperature": 55,
+  "lastUpdated": "2026-12-17T02:18:15.378970+00:00",
+  "temperature": 31,
   "temperatureUnit": "F",
-  "shortForecast": "Chance Light Rain",
-  "name": "This Afternoon",
-  "detailedForecast": "A chance of rain. Mostly cloudy. High near 55, with temperatures falling to around 37 in the afternoon. Northwest wind around 21 mph, with gusts as high as 43 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
+  "shortForecast": "Mostly Clear",
+  "name": "Tonight",
+  "detailedForecast": "Mostly clear, with a low around 31. Northwest wind 10 to 18 mph, with gusts as high as 48 mph."
 }
