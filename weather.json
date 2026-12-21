@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-21T08:46:15.024602+00:00",
-  "temperature": 30,
+  "lastUpdated": "2026-12-21T18:52:14.927963+00:00",
+  "temperature": 48,
   "temperatureUnit": "F",
-  "shortForecast": "Chance Light Rain",
-  "name": "Overnight",
-  "detailedForecast": "A chance of rain. Cloudy. Low around 30, with temperatures rising to around 36 overnight. Southwest wind around 5 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
+  "shortForecast": "Sunny",
+  "name": "This Afternoon",
+  "detailedForecast": "Sunny. High near 48, with temperatures falling to around 40 in the afternoon. West wind 9 to 18 mph, with gusts as high as 33 mph."
 }
