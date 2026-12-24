@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-23T22:50:42.862652+00:00",
-  "temperature": 52,
+  "lastUpdated": "2026-12-24T03:11:23.492738+00:00",
+  "temperature": 44,
   "temperatureUnit": "F",
-  "shortForecast": "Cloudy",
-  "name": "This Afternoon",
-  "detailedForecast": "Cloudy, with a high near 52. Southeast wind around 3 mph."
+  "shortForecast": "Cloudy then Chance Light Rain",
+  "name": "Tonight",
+  "detailedForecast": "A chance of rain after 3am. Cloudy. Low around 44, with temperatures rising to around 55 overnight. Southeast wind 8 to 14 mph, with gusts as high as 26 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
 }
