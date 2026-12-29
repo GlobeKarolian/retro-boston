@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-29T02:20:17.666130+00:00",
-  "temperature": 42,
+  "lastUpdated": "2026-12-29T10:47:19.721968+00:00",
+  "temperature": 43,
   "temperatureUnit": "F",
-  "shortForecast": "Light Rain",
-  "name": "Tonight",
-  "detailedForecast": "Rain and patchy fog. Mostly cloudy, with a low around 42. North wind around 7 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
+  "shortForecast": "Patchy Fog",
+  "name": "Overnight",
+  "detailedForecast": "Patchy fog and a slight chance of rain. Cloudy, with a low around 43. Northwest wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts less than a tenth of an inch possible."
 }
